@@ -1,0 +1,5 @@
+# Teste de cadeias
+cadeia vazia <- ""
+cadeia somarOuJuntar <- "Vai somar ou juntar? "+"2"+"3"
+cadeia diferente <- ("Isso " "e " "Aquilo")
+cadeia oQueEhIsso <- "isso ou \"aquilo\"?"

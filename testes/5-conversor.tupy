@@ -1,0 +1,7 @@
+#65 é o código ASCII do caractere 'A'
+inteiro ic <- inteiro('A') # ic = 65
+inteiro res <- ic + 2
+
+cadeia cr <- cadeia(9.57) # cr = "9.57"
+
+escrever(ic, cr, res)

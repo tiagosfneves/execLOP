@@ -1,0 +1,7 @@
+# Teste nulo
+real num1 <- nulo       
+inteiro num2 <- 2+2
+
+real res <- num1 + num2
+
+escrever(res)

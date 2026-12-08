@@ -1,0 +1,7 @@
+# Teste nulo
+real num1 <- 1.1       #nulo, real (1.1) não realiza as operações
+inteiro num2 <- 2+2
+
+real res <- num1 + num2
+
+escrever(res)

@@ -1,0 +1,11 @@
+real saldo <- 10.0
+real divida <- 3.0
+real novoSaldo <- saldo - divida
+
+saldo <- novoSaldo
+divida <- 0
+
+se saldo < 0.0:
+    escrever("Valor do saldo é: ", saldo, "Está em dívida.")
+senão:
+    escrever("Valor do saldo é: ", saldo)

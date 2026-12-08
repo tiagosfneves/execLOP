@@ -1,0 +1,16 @@
+# Determina o maior valor entre a, b e c conforme o fluxograma
+real a
+real b
+real c
+
+ler(a)
+ler(b)
+ler(c)
+
+se a > b e a > c:
+    escrever("a é o maior valor")
+senao:
+    se b > c:
+        escrever("b é o maior valor")
+    senao:
+        escrever("c é o maior valor")
